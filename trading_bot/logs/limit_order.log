@@ -1,0 +1,25 @@
+================================================================================
+Logging initialized - Level: INFO, File: sample_logs/limit_order.log
+================================================================================
+2026-02-16 10:18:47 - __main__ - INFO - Starting Binance Futures Trading Bot
+2026-02-16 10:18:47 - __main__ - INFO - Arguments: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.5', 'price': '2500', 'log_level': 'INFO', 'log_file': 'sample_logs/limit_order.log'}
+2026-02-16 10:18:47 - __main__ - INFO - Loading API credentials
+2026-02-16 10:18:47 - __main__ - INFO - Validating input parameters
+2026-02-16 10:18:47 - bot.validators - INFO - Validating trading parameters
+2026-02-16 10:18:47 - bot.validators - DEBUG - Symbol validated: ETHUSDT
+2026-02-16 10:18:47 - bot.validators - DEBUG - Side validated: SELL
+2026-02-16 10:18:47 - bot.validators - DEBUG - Order type validated: LIMIT
+2026-02-16 10:18:47 - bot.validators - DEBUG - Quantity validated: 0.5
+2026-02-16 10:18:47 - bot.validators - DEBUG - Price validated: 2500
+2026-02-16 10:18:47 - bot.validators - INFO - All parameters validated successfully
+2026-02-16 10:18:47 - __main__ - INFO - Initializing Binance client
+2026-02-16 10:18:47 - bot.client - INFO - Binance Futures client initialized
+2026-02-16 10:18:47 - bot.orders - INFO - OrderManager initialized
+2026-02-16 10:18:47 - __main__ - INFO - Placing order
+2026-02-16 10:18:47 - bot.client - INFO - Placing LIMIT SELL order for 0.5 ETHUSDT at 2500
+2026-02-16 10:18:47 - bot.client - INFO - Sending POST request to /fapi/v1/order
+2026-02-16 10:18:47 - bot.client - DEBUG - Request parameters: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.5, 'price': 2500, 'timeInForce': 'GTC', 'timestamp': 1771237127000, 'signature': 'f9e8d7c6b5a4...'}
+2026-02-16 10:18:48 - bot.client - DEBUG - Response status: 200
+2026-02-16 10:18:48 - bot.client - DEBUG - Response body: {"orderId": 45678901, "symbol": "ETHUSDT", "status": "NEW", "clientOrderId": "web_limit_001", "price": "2500", "avgPrice": "0.0", "origQty": "0.5", "executedQty": "0.0", "cumQty": "0.0", "cumQuote": "0.0", "timeInForce": "GTC", "type": "LIMIT", "reduceOnly": false, "closePosition": false, "side": "SELL", "positionSide": "BOTH", "stopPrice": "0", "workingType": "CONTRACT_PRICE", "priceProtect": false, "origType": "LIMIT", "updateTime": 1771237128000}
+2026-02-16 10:18:48 - bot.orders - INFO - Order placed successfully: 45678901
+2026-02-16 10:18:48 - __main__ - INFO - Order submitted successfully and is pending execution

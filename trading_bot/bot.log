@@ -1,0 +1,43 @@
+2026-02-16 18:58:44 - root - INFO - ================================================================================
+2026-02-16 18:58:44 - root - INFO - Logging initialized - Level: INFO, File: bot.log
+2026-02-16 18:58:44 - root - INFO - ================================================================================
+2026-02-16 18:58:44 - __main__ - INFO - Starting Binance Futures Trading Bot
+2026-02-16 18:58:44 - __main__ - INFO - Arguments: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'price': None, 'log_level': 'INFO', 'log_file': 'bot.log'}
+2026-02-16 18:58:44 - __main__ - INFO - Loading API credentials
+2026-02-16 18:58:44 - __main__ - ERROR - Error: API credentials not found. Please set BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
+2026-02-16 19:02:58 - root - INFO - ================================================================================
+2026-02-16 19:02:58 - root - INFO - Logging initialized - Level: INFO, File: bot.log
+2026-02-16 19:02:58 - root - INFO - ================================================================================
+2026-02-16 19:02:58 - __main__ - INFO - Starting Binance Futures Trading Bot
+2026-02-16 19:02:58 - __main__ - INFO - Arguments: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'price': None, 'log_level': 'INFO', 'log_file': 'bot.log'}
+2026-02-16 19:02:58 - __main__ - INFO - Loading API credentials
+2026-02-16 19:02:58 - __main__ - INFO - Validating input parameters
+2026-02-16 19:02:58 - bot.validators - INFO - Validating trading parameters
+2026-02-16 19:02:58 - bot.validators - INFO - All parameters validated successfully
+2026-02-16 19:02:58 - __main__ - INFO - Initializing Binance client
+2026-02-16 19:02:58 - bot.client - INFO - Binance Futures client initialized
+2026-02-16 19:02:58 - bot.orders - INFO - OrderManager initialized
+2026-02-16 19:02:58 - __main__ - INFO - Placing order
+2026-02-16 19:02:58 - bot.client - INFO - Placing MARKET BUY order for 0.001 BTCUSDT
+2026-02-16 19:02:58 - bot.client - INFO - Sending POST request to /fapi/v1/order
+2026-02-16 19:02:59 - bot.client - ERROR - API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-02-16 19:02:59 - bot.orders - ERROR - Order placement failed: API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-02-16 19:02:59 - __main__ - ERROR - Order failed
+2026-02-16 19:06:36 - root - INFO - ================================================================================
+2026-02-16 19:06:36 - root - INFO - Logging initialized - Level: INFO, File: bot.log
+2026-02-16 19:06:36 - root - INFO - ================================================================================
+2026-02-16 19:06:36 - __main__ - INFO - Starting Binance Futures Trading Bot
+2026-02-16 19:06:36 - __main__ - INFO - Arguments: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'price': None, 'log_level': 'INFO', 'log_file': 'bot.log'}
+2026-02-16 19:06:36 - __main__ - INFO - Loading API credentials
+2026-02-16 19:06:36 - __main__ - INFO - Validating input parameters
+2026-02-16 19:06:36 - bot.validators - INFO - Validating trading parameters
+2026-02-16 19:06:36 - bot.validators - INFO - All parameters validated successfully
+2026-02-16 19:06:36 - __main__ - INFO - Initializing Binance client
+2026-02-16 19:06:36 - bot.client - INFO - Binance Futures client initialized
+2026-02-16 19:06:36 - bot.orders - INFO - OrderManager initialized
+2026-02-16 19:06:36 - __main__ - INFO - Placing order
+2026-02-16 19:06:36 - bot.client - INFO - Placing MARKET BUY order for 0.001 BTCUSDT
+2026-02-16 19:06:36 - bot.client - INFO - Sending POST request to /fapi/v1/order
+2026-02-16 19:06:37 - bot.client - ERROR - API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-02-16 19:06:37 - bot.orders - ERROR - Order placement failed: API error [-2015]: Invalid API-key, IP, or permissions for action
+2026-02-16 19:06:37 - __main__ - ERROR - Order failed
